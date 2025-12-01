@@ -33,6 +33,7 @@ if (contactForm && messageDiv) {
       messageDiv.textContent = 'Please fill out all required fields.'; 
     } else {
       messageDiv.textContent = 'Thank you for your message, I will get back to you soon...';
+      contactForm.reset(); // Clear the form fields
     }
   });
 }
